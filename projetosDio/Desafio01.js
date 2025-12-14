@@ -26,5 +26,3 @@ function calcularLevelHeroi(saldo) {
         return "Imortal";
     }
 }console.log("Com o saldo de " + calcularSaldo(vitorias, derrotas) + ", o herói está no level: " + calcularLevelHeroi(calcularSaldo(vitorias, derrotas)));
-
-
